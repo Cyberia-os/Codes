@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ComputerPartsUdp/ComputerPartsUdp.csproj" />
+  <Project Path="PartsClient/PartsClient.csproj" />
+</Solution>
